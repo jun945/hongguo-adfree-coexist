@@ -1,30 +1,107 @@
 class	patch	signature
-smali_classes10.com.dragon.read.user.AcctManager	ret=false	forceLoginIfNeed(Landroid/content/Context;Ljava/lang/String;Lql4/d;Lcom/dragon/read/user/ILoginCallback;)Z ===
-smali_classes10.com.dragon.read.user.n1	ret=false	a(Landroid/content/Context;Ljava/lang/String;Lql4/d;Lcom/dragon/read/user/ILoginCallback;)Z ===
-smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	checkAdAvailable(Ljava/lang/String;Ljava/lang/String;)Z ===
-smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableFrontAdInspire()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableProgressAd()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enablePubBookAd()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableRecommendFlowAd()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableRequestAudioInfoFlowAd()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableRequestAudioPatchAd()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableSdkPatchAd()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableSeriesFeedTopViewAd()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableWindmillReconsitution()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.absettings.AdAbSettingsHelper	ret=false	d()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.absettings.AdAbSettingsHelper	ret=false	e()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.absettings.AdAbSettingsHelper	ret=false	f()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.absettings.AdAbSettingsHelper	ret=false	g()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.absettings.AdAbSettingsHelper	ret=false	h()Z ===
-smali_classes14.com.dragon.read.component.biz.impl.absettings.ILoginHalfScreen$$Impl	ret=null	getConfig()Lcom/dragon/read/component/biz/impl/absettings/LoginHalfScreen; ===
-smali_classes21.com.dragon.read.ad.onestop.seriespause.impl.SeriesPauseAdImpl	ret=false	canShowPauseAd(Lwn4/i;)Z ===
-smali_classes21.com.dragon.read.ad.onestop.seriespause.impl.SeriesPauseAdImpl	ret=false	enablePauseAd()Z ===
-smali_classes21.com.dragon.read.ad.onestop.story.controller.StoryAdController	ret=false	canInsertInCurrentScene(Lwn4/i;)Z ===
-smali_classes21.com.dragon.read.ad.onestop.story.controller.StoryAdController	ret=false	insertStoryAdView(Landroid/view/View;Ljava/lang/String;I)Z ===
-smali_classes21.z43.b	ret=false	a()Z ===
-smali_classes22.com.dragon.read.base.ssconfig.model.IAddBookshelfLoginGuide$$Impl	ret=null	getConfig()Lcom/dragon/read/base/ssconfig/model/AddBookshelfLoginGuide; ===
-smali_classes22.com.dragon.read.base.ssconfig.model.IGoldboxDialogLogin$$Impl	ret=null	getConfig()Lcom/dragon/read/base/ssconfig/model/GoldboxDialogLogin; ===
-smali_classes22.com.dragon.read.base.ssconfig.model.IMeTabLoginGuide$$Impl	ret=null	getConfig()Lcom/dragon/read/base/ssconfig/model/MeTabLoginGuide; ===
-smali_classes22.yb3.a	ret=false	b(Ljava/lang/String;)Z ===
-smali_classes22.yb3.a	ret=false	checkAdAvailable(Ljava/lang/String;Ljava/lang/String;)Z ===
-smali_classes22.yb3.a	ret=false	d(Ljava/lang/String;)Z ===
+smali_classes10.com.dragon.read.user.AccountServiceImpl	ret=void	openLoginActivity(Landroid/app/Activity;Ljava/lang/String;Lcom/dragon/read/plugin/common/callback/ILoginCallback;)V
+smali_classes10.com.dragon.read.user.AcctManager	ret=false	forceLoginIfNeed(Landroid/content/Context;Ljava/lang/String;Lql4/d;Lcom/dragon/read/user/ILoginCallback;)Z
+smali_classes10.com.dragon.read.user.AcctManager	ret=void	openLoginActivity(Landroid/content/Context;Lcom/dragon/base/ssconfig/model/LoginCommonInfo;Lcom/dragon/read/report/PageRecorder;Lcom/dragon/read/user/ILoginCallback;)V
+smali_classes10.com.dragon.read.user.AcctManager	ret=void	openLoginActivity(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;)V
+smali_classes10.com.dragon.read.user.AcctManager	ret=void	openLoginActivity(Landroid/content/Context;Ljava/lang/String;Lcom/dragon/read/user/ILoginCallback;)V
+smali_classes10.com.dragon.read.user.AcctManager	ret=void	openLoginActivity(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Lcom/dragon/read/report/PageRecorder;Lcom/dragon/read/user/ILoginCallback;)V
+smali_classes10.com.dragon.read.user.AcctManager	ret=void	requestDidOneKeyLogin(Ljava/lang/String;Lql4/a0;)V
+smali_classes10.com.dragon.read.user.m1	ret=void	run()V
+smali_classes10.com.dragon.read.user.n1	ret=false	a(Landroid/content/Context;Ljava/lang/String;Lql4/d;Lcom/dragon/read/user/ILoginCallback;)Z
+smali_classes10.com.dragon.read.user.n1	ret=false	b(Ljava/lang/String;Lcom/dragon/read/base/ssconfig/model/LoginDialogConfig;)Z
+smali_classes10.com.dragon.read.user.n1	ret=void	c(Landroid/content/Context;Ljava/lang/String;Ljava/util/HashMap;)V
+smali_classes10.com.dragon.read.util.j	ret=void	e(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;)V
+smali_classes10.com.dragon.read.util.j	ret=void	f(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;Lcom/dragon/read/pages/mine/LoginType;ZLjava/util/HashMap;)V
+smali_classes10.com.dragon.read.util.j	ret=void	g(Landroid/app/Activity;ILcom/dragon/read/report/PageRecorder;Ljava/lang/String;Z)V
+smali_classes10.com.dragon.read.util.j	ret=void	j(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/dragon/read/pages/mine/LoginType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	checkAdAvailable(Ljava/lang/String;Ljava/lang/String;)Z
+smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableFrontAdInspire()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableProgressAd()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enablePubBookAd()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableRecommendFlowAd()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableRequestAudioInfoFlowAd()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableRequestAudioPatchAd()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableSdkPatchAd()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableSeriesFeedTopViewAd()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsAdImpl	ret=false	enableWindmillReconsitution()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=false	canOneKeyLogin()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=false	enableNetIdLogin()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=false	isBookshelfRecallLoginShowTips()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=false	isFullScreenVideoLoginPageEnable()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=false	isRecallLoginValid()Z
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=false	showLoginGuideIfNeed(Landroid/app/Activity;Ljava/lang/String;Lcom/dragon/read/component/shortvideo/api/model/FollowScene;I)Z
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=null	getDyLoginDialog(Landroid/app/Activity;Lcom/dragon/read/report/PageRecorder;Ljava/util/HashMap;)Landroid/app/Dialog;
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	doBindDouyinWhenLogin(Landroid/app/Activity;ZLjava/lang/String;Lcom/dragon/read/component/biz/api/a;)V
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	doBindDouyinWhenLogin(Landroid/app/Activity;ZLjava/lang/String;ZLcom/dragon/read/component/biz/api/a;)V
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	doBindDouyinWhenLogin(Landroid/app/Activity;ZLjava/lang/String;ZZLcom/dragon/read/base/Args;Lcom/dragon/read/component/biz/api/a;)V
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	onShowLogin(Lcom/bytedance/sdk/account/induce/InduceResult;)V
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	openRecallLoginActivity(Landroid/content/Context;)V
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	openSevenScreenLoginActivity(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;)V
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	preloadDeviceOneLogin(Ljava/lang/String;)V
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	requestAwemeQuickLoginIfNeeded()V
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	requestDeviceOneKeyLogin(Landroid/app/Activity;Lql4/a0;Ljava/lang/String;Lql4/z;)V
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	requestDeviceOneLogin(Ljava/lang/String;)V
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	requestRecallLogin(Landroid/app/Activity;)V
+smali_classes14.com.dragon.read.component.biz.impl.NsMineImpl	ret=void	tryUpdateLoginGuideStrategy()V
+smali_classes14.com.dragon.read.component.biz.impl.absettings.AdAbSettingsHelper	ret=false	d()Z
+smali_classes14.com.dragon.read.component.biz.impl.absettings.AdAbSettingsHelper	ret=false	e()Z
+smali_classes14.com.dragon.read.component.biz.impl.absettings.AdAbSettingsHelper	ret=false	f()Z
+smali_classes14.com.dragon.read.component.biz.impl.absettings.AdAbSettingsHelper	ret=false	g()Z
+smali_classes14.com.dragon.read.component.biz.impl.absettings.AdAbSettingsHelper	ret=false	h()Z
+smali_classes14.com.dragon.read.component.biz.impl.absettings.ILoginHalfScreen$$Impl	ret=null	getConfig()Lcom/dragon/read/component/biz/impl/absettings/LoginHalfScreen;
+smali_classes14.pay.PayManager	custom	PayManager.gotoLogin -> Completable.complete()
+smali_classes19.com.bytedance.sdk.account.open.tt.impl.TTWebAuthorizeActivity	kill-activity	TTWebAuthorizeActivity
+smali_classes19.com.bytedance.sdk.open.aweme.mobile_auth.ui.DouYinAssociatedAuthActivity	kill-activity	DouYinAssociatedAuthActivity
+smali_classes19.com.bytedance.sdk.open.aweme.mobile_auth.ui.DouYinMobileAuthActivity	kill-activity	DouYinMobileAuthActivity
+smali_classes19.com.bytedance.sdk.open.douyin.ui.DouYinWebAuthorizeActivity	kill-activity	DouYinWebAuthorizeActivity
+smali_classes19.vg1.c	custom	vg1/c.d -> InduceResult(showLogin=false)
+smali_classes19.vg1.c	ret=void	c(Lcom/bytedance/sdk/account/induce/InduceResult;)V
+smali_classes19.vg1.c	ret=void	e()V
+smali_classes2.com.dragon.read.component.NsReaderBusinessDependImpl	ret=void	openLoginActivity(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;)V
+smali_classes2.com.dragon.read.component.NsShortVideoDependImpl	ret=void	openLoginActivity(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;)V
+smali_classes2.com.dragon.read.component.biz.api.ReaderBusinessDependImpl	ret=void	openLoginActivity(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;)V
+smali_classes2.com.dragon.read.component.j	custom	component/j.openLoginActivityResult -> Completable.complete()
+smali_classes2.com.dragon.read.component.j	ret=void	openLoginActivity(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;)V
+smali_classes2.com.dragon.read.component.j	ret=void	openLoginActivity(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;Lcom/dragon/read/pages/mine/LoginType;Z)V
+smali_classes2.com.dragon.read.component.j	ret=void	openLoginActivity(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;Lcom/dragon/read/pages/mine/LoginType;ZLjava/util/HashMap;)V
+smali_classes2.com.dragon.read.component.j	ret=void	openLoginActivityForResult(Landroid/app/Activity;ILcom/dragon/read/report/PageRecorder;Ljava/lang/String;)V
+smali_classes2.com.dragon.read.component.j	ret=void	openRecallLoginActivity(Landroid/content/Context;)V
+smali_classes2.com.dragon.read.hybrid.bridge.methods.login.OpenLoginModule	ret=void	call(Lcom/bytedance/sdk/bridge/model/IBridgeContext;Lorg/json/JSONObject;)V
+smali_classes20.com.dragon.base.ssconfig.template.ColdStartNewUserLoginOpt$a	ret=false	a()Z
+smali_classes20.com.dragon.base.ssconfig.template.MineTabClickToLogin	custom	MineTabClickToLogin.a -> default(false)
+smali_classes21.com.dragon.read.ad.onestop.seriespause.impl.SeriesPauseAdImpl	ret=false	canShowPauseAd(Lwn4/i;)Z
+smali_classes21.com.dragon.read.ad.onestop.seriespause.impl.SeriesPauseAdImpl	ret=false	enablePauseAd()Z
+smali_classes21.com.dragon.read.ad.onestop.story.controller.StoryAdController	ret=false	canInsertInCurrentScene(Lwn4/i;)Z
+smali_classes21.com.dragon.read.ad.onestop.story.controller.StoryAdController	ret=false	insertStoryAdView(Landroid/view/View;Ljava/lang/String;I)Z
+smali_classes21.z43.b	ret=false	a()Z
+smali_classes22.com.dragon.read.base.ssconfig.model.IAddBookshelfLoginGuide$$Impl	ret=null	getConfig()Lcom/dragon/read/base/ssconfig/model/AddBookshelfLoginGuide;
+smali_classes22.com.dragon.read.base.ssconfig.model.IGoldboxDialogLogin$$Impl	ret=null	getConfig()Lcom/dragon/read/base/ssconfig/model/GoldboxDialogLogin;
+smali_classes22.com.dragon.read.base.ssconfig.model.IMeTabLoginGuide$$Impl	ret=null	getConfig()Lcom/dragon/read/base/ssconfig/model/MeTabLoginGuide;
+smali_classes22.yb3.a	ret=false	b(Ljava/lang/String;)Z
+smali_classes22.yb3.a	ret=false	checkAdAvailable(Ljava/lang/String;Ljava/lang/String;)Z
+smali_classes22.yb3.a	ret=false	d(Ljava/lang/String;)Z
+smali_classes3.com.dragon.read.component.biz.impl.mall.hostservice.n	ret=void	showLogin(Landroid/app/Activity;Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function1;)V
+smali_classes3.com.dragon.read.component.biz.impl.mine.HalfScreenBindDouyinActivity	kill-activity	HalfScreenBindDouyinActivity
+smali_classes3.com.dragon.read.component.biz.impl.mine.HalfScreenLoginActivity	kill-activity	HalfScreenLoginActivity
+smali_classes3.com.dragon.read.component.biz.impl.mine.HongguoMineConfigImpl	custom	HongguoMineConfigImpl.shouldShowLogin -> InduceResult(showLogin=false)
+smali_classes3.com.dragon.read.component.biz.impl.mine.HongguoMineConfigImpl	ret=void	initNetIdLoginService(Landroid/app/Application;)V
+smali_classes3.com.dragon.read.component.biz.impl.mine.HongguoMineConfigImpl	ret=void	tryUpdateLoginGuideStrategy()V
+smali_classes3.com.dragon.read.component.biz.impl.mine.LoginActivity	kill-activity	LoginActivity
+smali_classes3.com.dragon.read.component.biz.impl.mine.login.BsFullScreenLoginPageService	ret=false	canShow()Z
+smali_classes3.com.dragon.read.component.biz.impl.mine.login.retain.BsLoginRetainServiceImpl	ret=false	tryShowRetainDialog(Landroid/content/Context;Landroidx/lifecycle/Lifecycle;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)Z
+smali_classes3.com.dragon.read.component.biz.impl.mine.login.retain.BsLoginRetainServiceImpl	ret=void	showDialog(Landroid/content/Context;Lcom/dragon/read/pop/IPopProxy$IPopTicket;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+smali_classes3.com.dragon.read.component.biz.impl.mine.login.retain.BsLoginRetainServiceImpl	ret=void	showKmpDialog(Landroid/app/Activity;Lcom/dragon/read/pop/IPopProxy$IPopTicket;Ljava/lang/String;Ljava/lang/String;Lkotlin/jvm/functions/Function0;Lkotlin/jvm/functions/Function0;)V
+smali_classes3.com.dragon.read.component.biz.impl.mine.login.retain.p	kill-dialog	p
+smali_classes3.com.dragon.read.component.biz.impl.mine.scan.ScanWebLoginConfirmActivity	kill-activity	ScanWebLoginConfirmActivity
+smali_classes3.com.dragon.read.component.biz.impl.mine.ui.b	kill-dialog	b
+smali_classes3.k84.i3	ret=void	a(Lkotlin/jvm/functions/Function1;)V
+smali_classes3.k84.i3	ret=void	b()V
+smali_classes4.com.dragon.read.component.shortvideo.impl.NsShortVideoImpl	ret=false	isForceLoginWhenCollect()Z
+smali_classes4.com.dragon.read.component.shortvideo.impl.NsShortVideoImpl	ret=false	isForceLoginWhenLike()Z
+smali_classes6.com.dragon.read.kmp.mine.login.retain.LoginRetainDialogFragment	kill-dialogfragment	LoginRetainDialogFragment
+smali_classes7.com.dragon.read.pages.main.MainFragmentActivity	ret=void	v2()V
+smali_classes7.com.dragon.read.pages.main.p1	ret=void	accept(Ljava/lang/Object;)V
+smali_classes7.com.dragon.read.pages.main.s1	ret=void	run()V
+smali_classes7.ga6.h	custom	ga6/h.call -> Boolean.FALSE
+smali_classes7.sa6.t4	ret=void	b(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;Lcom/dragon/read/pages/mine/LoginType;)V
+smali_classes7.sa6.t4	ret=void	openLoginActivity(Landroid/content/Context;Lcom/dragon/read/report/PageRecorder;Ljava/lang/String;)V
